@@ -76,7 +76,7 @@ npm ci
 node --test tests/test_grade_endpoint.mjs tests/test_hosted_transcription.mjs
 ```
 
-기본 연습장 실행은 첫 번째 ZIP만 사용합니다. 정적 배포 빌드에 필요한 OCR 런타임까지 복원하려면 **저장소 루트**에서 아래 두 ZIP을 같은 `project/`에 풉니다. 각 런타임 묶음에는 원래의 라이선스 고지가 포함돼 있습니다. 전체 원본 지면을 사용하는 오프라인 자료 감사에는 별도의 지면 캐시가 필요합니다.
+기본 연습장 실행은 첫 번째 ZIP만 사용합니다. 정적 배포 빌드에 필요한 OCR 런타임까지 복원하려면 **저장소 루트**에서 아래 두 ZIP을 같은 `project/`에 풉니다. 각 런타임 묶음에는 원래의 라이선스 고지가 포함돼 있습니다. 전체 회귀 테스트에는 두 런타임도 풀고 가상환경에서 `python -m pip install -r requirements-dev.txt`, `npm ci`, `npm --prefix tests/photo-ui ci`, `npm test`를 실행합니다. 전체 원본 지면을 사용하는 별도의 운영자용 자료 감사에는 원본 지면 캐시가 필요합니다.
 
 ```sh
 python3.12 -m zipfile -e ocr-runtime-1.zip project
